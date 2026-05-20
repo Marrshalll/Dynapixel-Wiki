@@ -153,7 +153,7 @@ import ImageGallery from '@site/src/components/ImageGallery';
 
 感谢你对本 Wiki 作出的贡献！
 
-## 步骤5：对拉取请求进行更改 {#step-5-making-changes-to-your-pull-request}
+## 步骤5：对拉取请求进行更改
 
 如果你已经提交了拉取请求，但你仍想更改一些文件，你可以重复 步骤 2。
 
