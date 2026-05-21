@@ -1,0 +1,9 @@
+{
+  "label": "附属：粘液匠魂",
+  "position": 1,
+  "link": {
+    "type": "generated-index",
+    "description": "有关粘液匠魂的帮助文档",
+    "slug": "slimetinker"
+  }
+}
